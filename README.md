@@ -21,7 +21,7 @@ I'm part of the **Immunology and Breastfeeding team** at The Kids Research Insti
 | Project | What it does |
 |---|---|
 | [**MicrobialExplorer**](https://github.com/agudeloromero/MicrobialExplorer) | Microbiome and virome analysis platform with a Shiny web interface |
-| [**limma-deg-explorer**](https://github.com/agudeloromero/limma-deg-explorer) | Parallel R and Python Shiny apps for RNA-seq differential expression and GO enrichment · [R app](https://agudeloromero.shinyapps.io/limma-deg-explorer) - [Python app](https://huggingface.co/spaces/agudeloromero/limma-deg-explorer) |
+| [**limma-deg-explorer**](https://github.com/agudeloromero/limma-deg-explorer) | Parallel R and Python Shiny apps for RNA-seq differential expression and GO enrichment - [R app](https://agudeloromero.shinyapps.io/limma-deg-explorer) - [Python app](https://huggingface.co/spaces/agudeloromero/limma-deg-explorer) |
 
 ### 🧪 Quality control
 
