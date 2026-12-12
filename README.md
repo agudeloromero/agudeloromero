@@ -5,7 +5,7 @@ I'm part of the **Immunology and Breastfeeding team** at The Kids Research Insti
 
 🧬 **Research:** respiratory & gut microbiome and virome · human milk · multi-omics integration  
 🛠️ **I build:** reproducible Nextflow/nf-core and Snakemake pipelines, and interactive Shiny apps that make omics data easier to explore  
-🌎 Colombian in Australia · ¡hablo español!
+🌎 Colombian in Australia ¡hablo español!
 
 ---
 
